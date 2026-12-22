@@ -1,3 +1,12 @@
 # 内容：lyf_direct
 #
 DOMAIN,link01.nobodys.uk
+
+# Tailscale 直连（避免走透明代理影响 DERP 选择与 UDP 打洞）
+IP-CIDR,REDACTED/32,no-resolve
+IP-CIDR,REDACTED/32,no-resolve
+IP-CIDR,REDACTED/32,no-resolve
+IP-CIDR,100.64.0.0/10,no-resolve
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net
