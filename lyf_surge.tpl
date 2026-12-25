@@ -13,7 +13,7 @@ encrypted-dns-server = https://223.5.5.5/dns-query, https://doh.pub/dns-query, h
 # 劫持常见硬编码 DNS 的明文查询，统一交给 Surge 解析
 hijack-dns = 8.8.8.8:53, 8.8.4.4:53, 1.1.1.1:53, 1.0.0.1:53
 # FakeDNS 排除清单：STUN/NAT、游戏联机、系统连通性检测、谷歌 FCM 推送、苹果 APNs 推送必须拿真实 IP，避免微信语音/联机/推送/上网认证异常
-always-real-ip = *.srv.nintendo.net, *.stun.playstation.net, xbox.*.microsoft.com, *.xboxlive.com, *.msftncsi.com, *.msftconnecttest.com, stun.*, +.time.apple.com, pool.ntp.org, +.ntp.org.cn, *.ts.net, *.tailscale.com, *.tailscale.io, mtalk.google.com, mtalk4.google.com, mtalk5.google.com, mtalk6.google.com, alt1-mtalk.google.com, alt2-mtalk.google.com, alt3-mtalk.google.com, alt4-mtalk.google.com, alt5-mtalk.google.com, android.googleapis.com, fcmtoken.googleapis.com, device-provisioning.googleapis.com, *.push.apple.com
+always-real-ip = *.srv.nintendo.net, *.stun.playstation.net, xbox.*.microsoft.com, *.xboxlive.com, *.msftncsi.com, *.msftconnecttest.com, stun.*, +.time.apple.com, pool.ntp.org, +.ntp.org.cn, *.ts.net, *.tailscale.com, *.tailscale.io, mtalk.google.com, mtalk4.google.com, mtalk5.google.com, mtalk6.google.com, alt1-mtalk.google.com, alt2-mtalk.google.com, alt3-mtalk.google.com, alt4-mtalk.google.com, alt5-mtalk.google.com, android.googleapis.com, fcmtoken.googleapis.com, device-provisioning.googleapis.com, *.push.apple.com, captive.apple.com, detectportal.firefox.com, hotspot-detect.mozilla.org, connectivitycheck.gstatic.com, clients3.google.com, network-test.debian.org, nmcheck.gnome.org, +.home.arpa, +.internal, time.windows.com, +.time.google.com, +.pool.ntp.org, +.nintendo.net, +.playstation.net
 exclude-simple-hostnames = true
 
 test-timeout = 4

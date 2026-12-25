@@ -10,3 +10,12 @@ IP-CIDR,100.64.0.0/10,no-resolve
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
 DOMAIN-SUFFIX,ts.net
+
+# 公共 WiFi 门户检测（Captive Portal）必须直连：走代理会"假成功"，酒店认证页弹不出
+DOMAIN,captive.apple.com
+DOMAIN,detectportal.firefox.com
+DOMAIN,hotspot-detect.mozilla.org
+DOMAIN,connectivitycheck.gstatic.com
+DOMAIN,clients3.google.com
+DOMAIN,network-test.debian.org
+DOMAIN,nmcheck.gnome.org

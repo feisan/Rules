@@ -34,6 +34,20 @@ dns:
     - fcmtoken.googleapis.com
     - device-provisioning.googleapis.com
     - +.push.apple.com
+    - captive.apple.com
+    - detectportal.firefox.com
+    - hotspot-detect.mozilla.org
+    - connectivitycheck.gstatic.com
+    - clients3.google.com
+    - network-test.debian.org
+    - nmcheck.gnome.org
+    - +.home.arpa
+    - +.internal
+    - time.windows.com
+    - +.time.google.com
+    - +.pool.ntp.org
+    - +.nintendo.net
+    - +.playstation.net
     - '+.msftconnecttest.com'
     - '+.msftncsi.com'
     - '+.xboxlive.com'
