@@ -13,7 +13,7 @@ dns:
   ipv6: false
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
-  # FakeDNS 排除清单：STUN/NAT、游戏联机、系统连通性检测拿真实 IP
+  # FakeDNS 排除清单：STUN/NAT、游戏联机、系统连通性检测、谷歌 FCM 推送、苹果 APNs 推送拿真实 IP
   fake-ip-filter:
     - '*.lan'
     - '*.local'
@@ -21,6 +21,19 @@ dns:
     - '+.ts.net'
     - '+.tailscale.com'
     - '+.tailscale.io'
+    - mtalk.google.com
+    - mtalk4.google.com
+    - mtalk5.google.com
+    - mtalk6.google.com
+    - alt1-mtalk.google.com
+    - alt2-mtalk.google.com
+    - alt3-mtalk.google.com
+    - alt4-mtalk.google.com
+    - alt5-mtalk.google.com
+    - android.googleapis.com
+    - fcmtoken.googleapis.com
+    - device-provisioning.googleapis.com
+    - +.push.apple.com
     - '+.msftconnecttest.com'
     - '+.msftncsi.com'
     - '+.xboxlive.com'
