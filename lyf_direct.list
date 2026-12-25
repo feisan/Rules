@@ -2,13 +2,8 @@
 #
 DOMAIN,link01.nobodys.uk
 
-# Tailscale / 自建服务器直连
-IP-CIDR,REDACTED/32,no-resolve
-IP-CIDR,REDACTED/32,no-resolve
-IP-CIDR,REDACTED/32,no-resolve
-IP-CIDR,REDACTED/32,no-resolve
-IP-CIDR,REDACTED/32,no-resolve
-IP-CIDR,REDACTED/32,no-resolve
+# Tailscale / 自建服务器直连（服务器 IP 不公开：有域名的按域名匹配，无域名的纯 IP 直连由漏网之鱼 DIRECT 兑底）
+DOMAIN-SUFFIX,binghong.me
 IP-CIDR,100.64.0.0/10,no-resolve
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
