@@ -1,0 +1,47 @@
+{% if request.target == "clash" or request.target == "clashr" %}
+
+port: {{ default(global.clash.http_port, "7890") }}
+socks-port: {{ default(global.clash.socks_port, "7891") }}
+allow-lan: {{ default(global.clash.allow_lan, "true") }}
+mode: Rule
+log-level: {{ default(global.clash.log_level, "info") }}
+external-controller: {{ default(global.clash.external_controller, "127.0.0.1:9090") }}
+# LYF 专用 Clash 模板：DNS 常开（不再依赖 clash.dns=1 参数），国内 DoH 直连解析
+dns:
+  enable: true
+  listen: :1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  # FakeDNS 排除清单：STUN/NAT、游戏联机、系统连通性检测拿真实 IP
+  fake-ip-filter:
+    - '*.lan'
+    - '*.local'
+    - '*.localdomain'
+    - '+.msftconnecttest.com'
+    - '+.msftncsi.com'
+    - '+.xboxlive.com'
+    - '*.srv.nintendo.net'
+    - '*.stun.playstation.net'
+    - 'stun.*'
+    - '+.time.apple.com'
+    - 'pool.ntp.org'
+    - '+.ntp.org.cn'
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://223.5.5.5/dns-query
+    - https://doh.pub/dns-query
+    - https://1.12.12.12/dns-query
+{% if local.clash.new_field_name == "true" %}
+proxies: ~
+proxy-groups: ~
+rules: ~
+{% else %}
+Proxy: ~
+Proxy Group: ~
+Rule: ~
+{% endif %}
+
+{% endif %}
