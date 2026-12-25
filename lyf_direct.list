@@ -2,7 +2,10 @@
 #
 DOMAIN,link01.nobodys.uk
 
-# Tailscale 直连（避免走透明代理影响 DERP 选择与 UDP 打洞）
+# Tailscale / 自建服务器直连（避免走透明代理影响 DERP 选择与 UDP 打洞；自建 Trojan/SSH/订阅源入口勿绕代理）
+IP-CIDR,REDACTED/32,no-resolve
+IP-CIDR,REDACTED/32,no-resolve
+IP-CIDR,REDACTED/32,no-resolve
 IP-CIDR,REDACTED/32,no-resolve
 IP-CIDR,REDACTED/32,no-resolve
 IP-CIDR,REDACTED/32,no-resolve
