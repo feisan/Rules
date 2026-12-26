@@ -10,3 +10,6 @@ DOMAIN-SUFFIX,ideo.com
 DOMAIN-SUFFIX,go.dev
 DOMAIN-SUFFIX,c.gle
 
+
+# Surge 更新源（appcast；安装包 dl.nssurge.com 已被上面的 nssurge.com 覆盖）
+DOMAIN-SUFFIX,sgupd.com
