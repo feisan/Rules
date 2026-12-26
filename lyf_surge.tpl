@@ -21,6 +21,43 @@ internet-test-url = http://connect.rom.miui.com/generate_204
 proxy-test-url = http://www.gstatic.com/generate_204
 geoip-maxmind-url = https://testingcf.jsdelivr.net/gh/alecthw/mmdb_china_ip_list@release/lite/Country.mmdb
 
+[Host]
+# 节点域名防污染映射（同步自 TAG/Yiyo/Forest 源，2026-12-26）
+mk7294vx18.feishupkg.net = zk6381mv27.larkenterprise.net
+qp5831zn46.feishupkg.net = pn4729qx54.larkenterprise.net
+rw2168hf93.feishupkg.net = wf8153kr62.larkenterprise.net
+bt9472kc35.feishupkg.net = jt2946bz18.larkenterprise.net
+yv3816mp72.feishupkg.net = vc7532hn91.larkenterprise.net
+jn6259wd14.feishupkg.net = rm1864yp35.larkenterprise.net
+fz8143ql67.feishupkg.net = qx9271ld48.larkenterprise.net
+hc5728rx29.feishupkg.net = hb3548tw26.larkenterprise.net
+np3961vk85.feishupkg.net = ny6815fc73.larkenterprise.net
+xd7482bm31.feishupkg.net = kp4392vj16.larkenterprise.net
+kg2519tw64.feishupkg.net = fd8257mr49.larkenterprise.net
+vr8635pj42.feishupkg.net = xu3168zn57.larkenterprise.net
+ls4276qn58.feishupkg.net = lg5942pw83.larkenterprise.net
+kq4827mt19.ibytedapm.net = mq7382vk19.bytehwm.net
+rx1936nb82.ibytedapm.net = rx4169bn53.bytehwm.net
+vf7251lk46.ibytedapm.net = zt8251fw27.bytehwm.net
+pj3849wd27.ibytedapm.net = kp2947jd81.bytehwm.net
+ht9163qz51.ibytedapm.net = hv5638cm42.bytehwm.net
+bm5728xc93.ibytedapm.net = nw9174qx36.bytehwm.net
+nw2486fr15.ibytedapm.net = yb3826lt95.bytehwm.net
+zd8317kp64.ibytedapm.net = fc6519pr28.bytehwm.net
+xk5927mv41.feishucdn.net = qv6284mk37.ibytedapmo.com
+bp8361zr25.feishucdn.net = zn4159hp82.ibytedapmo.com
+nf2748wd63.feishucdn.net = wb7932fx16.ibytedapmo.com
+qj6193ht82.feishucdn.net = xm3748qn65.ibytedapmo.com
+vc4852lk17.feishucdn.net = xm3748qn65.ibytedapmo.com
+rm9274fx36.feishucdn.net = wb7932fx16.ibytedapmo.com
+tz3518pn94.feishucdn.net = zn4159hp82.ibytedapmo.com
+hw7639cg52.feishucdn.net = qv6284mk37.ibytedapmo.com
+bt5739kc82.feishucdn.net = zn4159hp82.ibytedapmo.com
+localhost = 127.0.0.1
+syria.sy = 127.0.0.1
+apt-hcloud.dev = server:https://38.207.164.191:8080/dns-query
+*.apt-hcloud.dev = server:https://38.207.164.191:8080/dns-query
+
 [Replica]
 hide-apple-request = true
 hide-crashlytics-request = true
