@@ -2,8 +2,7 @@
 #
 DOMAIN,link01.nobodys.uk
 
-# Tailscale / 自建服务器直连
-DOMAIN-SUFFIX,binghong.me
+# Tailscale 直连
 IP-CIDR,100.64.0.0/10,no-resolve
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
