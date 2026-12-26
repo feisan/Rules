@@ -62,18 +62,14 @@ dns:
     - 119.29.29.29
   nameserver:
     - https://223.5.5.5/dns-query
-    - https://doh.pub/dns-query
+    - https://223.6.6.6/dns-query
     - https://1.12.12.12/dns-query
-  # 国际兜底：国内 DoH 不可达时接管解析（海外/异网防 context deadline exceeded）；fallback-filter 防污染结果
+  # 兑底：国内 DoT + 明文 UDP（纯 IP、国内网络必通）；8.8.8.8/1.1.1.1 在国内被墙，不可依赖
   fallback:
-    - tls://8.8.8.8
-    - tls://1.1.1.1
-    - https://dns.google/dns-query
-  fallback-filter:
-    geoip: true
-    geoip-code: CN
-    ipcidr:
-      - 240.0.0.0/4
+    - tls://223.5.5.5
+    - tls://119.29.29.29
+    - 223.5.5.5
+    - 119.29.29.29
 {% if local.clash.new_field_name == "true" %}
 proxies: ~
 proxy-groups: ~
