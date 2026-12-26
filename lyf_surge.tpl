@@ -8,8 +8,8 @@ skip-proxy = 127.0.0.1, 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, 100.64.0.0/10
 bypass-tun = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12
 # 上游 UDP DNS（国内直连解析，作为 DoH 的兜底）
 dns-server = 223.5.5.5, 119.29.29.29
-# DoH 用国内双线 https（不用 h3/QUIC：常被网络环境拦截；不用已停摆的 rubyfish/cfiec）
-encrypted-dns-server = https://223.5.5.5/dns-query, https://doh.pub/dns-query, https://1.12.12.12/dns-query
+# DoH：国内双线优先 + 国际兜底尾（海外/异网防解析超时）；不用 h3/QUIC（常被拦截），不用已停摆的 rubyfish/cfiec
+encrypted-dns-server = https://223.5.5.5/dns-query, https://doh.pub/dns-query, https://1.12.12.12/dns-query, https://dns.google/dns-query, https://1.1.1.1/dns-query
 # 劫持常见硬编码 DNS 的明文查询，统一交给 Surge 解析
 hijack-dns = 8.8.8.8:53, 8.8.4.4:53, 1.1.1.1:53, 1.0.0.1:53
 # FakeDNS 排除清单：STUN/NAT、游戏联机、系统连通性检测、谷歌 FCM 推送、苹果 APNs 推送必须拿真实 IP，避免微信语音/联机/推送/上网认证异常
